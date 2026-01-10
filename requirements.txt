@@ -1,0 +1,13 @@
+dash==2.14.2
+dash-bootstrap-components==1.6.0
+plotly==5.18.0
+pandas==2.1.4
+numpy==1.24.4
+networkx==3.2.1
+python-louvain==0.16
+requests==2.31.0
+pyyaml==6.0.1
+flask==3.0.0
+gunicorn==21.2.0
+kaleido==0.2.1
+openpyxl==3.1.2
